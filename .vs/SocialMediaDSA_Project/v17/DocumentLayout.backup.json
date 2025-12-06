@@ -1,0 +1,672 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\bl\\userlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:bl\\userlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|e:\\uet sems 3\\dsa\\dsa lab manuals\\socialmediadsa_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\bl\\actionnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:bl\\actionnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\bl\\usernode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:bl\\usernode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\bl\\feedqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:bl\\feedqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\friendwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\friendwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\addfriendform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\addfriendform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\postwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\postwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\profileheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\profileheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\friendwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\friendwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\profileheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\profileheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\postwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\postwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\personaldetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\personaldetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\addfriendform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\addfriendform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\dl\\userdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:dl\\userdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\dl\\postdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:dl\\postdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\dl\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:dl\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\bl\\postnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:bl\\postnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\bl\\commentnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:bl\\commentnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\personaldetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\personaldetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|e:\\uet sems 3\\dsa\\dsa lab manuals\\socialmediadsa_project\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\peoplewidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\peoplewidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\peoplewidget.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\peoplewidget.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\peoplewidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\peoplewidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\addfriendform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\addfriendform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\friendwidget.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\friendwidget.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\personaldetailsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\personaldetailsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\registerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\registerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\ui\\postwidget.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:ui\\postwidget.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35D77EAB-0666-4BAD-91A1-1F05803B1053}|SocialMediaDSA_Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserDL.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\DL\\UserDL.cs",
+              "RelativeDocumentMoniker": "DL\\UserDL.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\DL\\UserDL.cs",
+              "RelativeToolTip": "DL\\UserDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAP8AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:39:58.478Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\Dashboard.cs",
+              "RelativeDocumentMoniker": "UI\\Dashboard.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\Dashboard.cs",
+              "RelativeToolTip": "UI\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T11:38:47.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddFriendForm.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\AddFriendForm.cs",
+              "RelativeDocumentMoniker": "UI\\AddFriendForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\AddFriendForm.cs [Design]",
+              "RelativeToolTip": "UI\\AddFriendForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:20:50.236Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\Dashboard.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\Dashboard.Designer.cs",
+              "RelativeToolTip": "UI\\Dashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T11:57:40.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeedQueue.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\FeedQueue.cs",
+              "RelativeDocumentMoniker": "BL\\FeedQueue.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\FeedQueue.cs",
+              "RelativeToolTip": "BL\\FeedQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:36:39.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserLinkedList.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\UserLinkedList.cs",
+              "RelativeDocumentMoniker": "BL\\UserLinkedList.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\UserLinkedList.cs",
+              "RelativeToolTip": "BL\\UserLinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:37:11.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserNode.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\UserNode.cs",
+              "RelativeDocumentMoniker": "BL\\UserNode.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\UserNode.cs",
+              "RelativeToolTip": "BL\\UserNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:35:50.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ActionNode.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\ActionNode.cs",
+              "RelativeDocumentMoniker": "BL\\ActionNode.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\ActionNode.cs",
+              "RelativeToolTip": "BL\\ActionNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T11:22:55.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:57:37.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\Dashboard.cs",
+              "RelativeDocumentMoniker": "UI\\Dashboard.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\Dashboard.cs [Design]",
+              "RelativeToolTip": "UI\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:42:55.981Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PostWidget.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PostWidget.cs",
+              "RelativeDocumentMoniker": "UI\\PostWidget.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PostWidget.cs [Design]",
+              "RelativeToolTip": "UI\\PostWidget.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T09:11:05.565Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProfileHeader.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\ProfileHeader.cs",
+              "RelativeDocumentMoniker": "UI\\ProfileHeader.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\ProfileHeader.cs [Design]",
+              "RelativeToolTip": "UI\\ProfileHeader.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T19:19:49.895Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FriendWidget.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\FriendWidget.cs",
+              "RelativeDocumentMoniker": "UI\\FriendWidget.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\FriendWidget.cs [Design]",
+              "RelativeToolTip": "UI\\FriendWidget.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T11:54:36.151Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FriendWidget.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\FriendWidget.cs",
+              "RelativeDocumentMoniker": "UI\\FriendWidget.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\FriendWidget.cs",
+              "RelativeToolTip": "UI\\FriendWidget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T11:54:57.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "UI\\RegisterForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\RegisterForm.cs",
+              "RelativeToolTip": "UI\\RegisterForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:45:24.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProfileHeader.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\ProfileHeader.cs",
+              "RelativeDocumentMoniker": "UI\\ProfileHeader.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\ProfileHeader.cs",
+              "RelativeToolTip": "UI\\ProfileHeader.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T19:19:59.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PostWidget.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PostWidget.cs",
+              "RelativeDocumentMoniker": "UI\\PostWidget.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PostWidget.cs",
+              "RelativeToolTip": "UI\\PostWidget.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAADwv3AAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T09:16:40.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PersonalDetailsForm.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PersonalDetailsForm.cs",
+              "RelativeDocumentMoniker": "UI\\PersonalDetailsForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PersonalDetailsForm.cs",
+              "RelativeToolTip": "UI\\PersonalDetailsForm.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:32:47.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "UI\\LoginForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\LoginForm.cs",
+              "RelativeToolTip": "UI\\LoginForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwCAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:51:21.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddFriendForm.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\AddFriendForm.cs",
+              "RelativeDocumentMoniker": "UI\\AddFriendForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\AddFriendForm.cs",
+              "RelativeToolTip": "UI\\AddFriendForm.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:21:27.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PostDL.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\DL\\PostDL.cs",
+              "RelativeDocumentMoniker": "DL\\PostDL.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\DL\\PostDL.cs",
+              "RelativeToolTip": "DL\\PostDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:40:46.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\DL\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DL\\DatabaseHelper.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\DL\\DatabaseHelper.cs",
+              "RelativeToolTip": "DL\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:22:27.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PostNode.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\PostNode.cs",
+              "RelativeDocumentMoniker": "BL\\PostNode.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\PostNode.cs",
+              "RelativeToolTip": "BL\\PostNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:33:54.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CommentNode.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\CommentNode.cs",
+              "RelativeDocumentMoniker": "BL\\CommentNode.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\BL\\CommentNode.cs",
+              "RelativeToolTip": "BL\\CommentNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:38:01.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "UI\\RegisterForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "UI\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:36:28.367Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PersonalDetailsForm.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PersonalDetailsForm.cs",
+              "RelativeDocumentMoniker": "UI\\PersonalDetailsForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PersonalDetailsForm.cs [Design]",
+              "RelativeToolTip": "UI\\PersonalDetailsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:32:11.493Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "UI\\LoginForm.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\LoginForm.cs [Design]",
+              "RelativeToolTip": "UI\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:43:29.385Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-04T05:32:51.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PeopleWidget.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PeopleWidget.cs",
+              "RelativeDocumentMoniker": "UI\\PeopleWidget.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PeopleWidget.cs",
+              "RelativeToolTip": "UI\\PeopleWidget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T19:37:24.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AddFriendForm.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\AddFriendForm.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\AddFriendForm.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\AddFriendForm.Designer.cs",
+              "RelativeToolTip": "UI\\AddFriendForm.Designer.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAiwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:21:01.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PeopleWidget.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PeopleWidget.cs",
+              "RelativeDocumentMoniker": "UI\\PeopleWidget.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PeopleWidget.cs [Design]",
+              "RelativeToolTip": "UI\\PeopleWidget.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T19:36:19.746Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PeopleWidget.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PeopleWidget.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\PeopleWidget.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PeopleWidget.Designer.cs",
+              "RelativeToolTip": "UI\\PeopleWidget.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwDQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T19:36:46.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FriendWidget.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\FriendWidget.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\FriendWidget.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\FriendWidget.Designer.cs",
+              "RelativeToolTip": "UI\\FriendWidget.Designer.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAswHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:44:00.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PersonalDetailsForm.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PersonalDetailsForm.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\PersonalDetailsForm.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PersonalDetailsForm.Designer.cs",
+              "RelativeToolTip": "UI\\PersonalDetailsForm.Designer.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAswJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:33:02.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\LoginForm.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\LoginForm.Designer.cs",
+              "RelativeToolTip": "UI\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAswNQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:47:44.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RegisterForm.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\RegisterForm.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\RegisterForm.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\RegisterForm.Designer.cs",
+              "RelativeToolTip": "UI\\RegisterForm.Designer.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAswAQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:50:00.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PostWidget.Designer.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PostWidget.Designer.cs",
+              "RelativeDocumentMoniker": "UI\\PostWidget.Designer.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\UI\\PostWidget.Designer.cs",
+              "RelativeToolTip": "UI\\PostWidget.Designer.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAswMAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T09:25:35.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:23:24.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "E:\\UET SEMS 3\\DSA\\DSA LAB MANUALS\\SocialMediaDSA_Project\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:17:45.835Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
